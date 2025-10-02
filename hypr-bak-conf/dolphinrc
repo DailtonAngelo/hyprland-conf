@@ -1,0 +1,18 @@
+[ExtractDialog]
+1920x1080 screen: Window-Maximized=true
+DirHistory[$e]=/run/media/big/Ventoy/
+
+[General]
+RememberOpenedTabs=false
+Version=202
+ViewPropsTimestamp=2025,8,17,22,4,6.58
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=appimagethumbnail,audiothumbnail,comicbookthumbnail,cursorthumbnail,directorythumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,imagethumbnail,jpegthumbnail,kraorathumbnail,opendocumentthumbnail,svgthumbnail,windowsexethumbnail,windowsimagethumbnail,ffmpegthumbs,gdk-pixbuf-thumbnailer,librsvg,jxl,gsf-office,ffmpegthumbnailer,heif,avif
